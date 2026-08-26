@@ -105,7 +105,7 @@ IoT_LoRa/
 
 ## Instalación y ejecución
 
-## 1) Firmware (ESP32)
+### 1) Firmware (ESP32)
 
 ### Configurar parámetros
 Editar:
@@ -132,7 +132,7 @@ pio run -t upload
 pio device monitor -b 115200
 ```
 
-## 2) Servidor
+### 2) Servidor
 
 Ir al directorio del servidor:
 ```bash
@@ -199,4 +199,3 @@ Devuelve:
 - **HMAC no coincide**: comprobar que `HMAC_KEY` sea idéntica en firmware y servidor.
 - **Padding inválido / Base64 inválido**: revisar transmisión y consistencia de claves/IV.
 - **GPS inválido**: esperar fix de satélites y confirmar pines/variante de placa.
-
